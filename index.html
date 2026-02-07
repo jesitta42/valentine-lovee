@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>First Valentine’s Day</title>
+
+<style>
+body {
+    background-color: #fff0f5;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+.rose {
+    font-size: 120px;
+    margin-top: 80px;
+}
+h1 {
+    color: #c2185b;
+}
+button {
+    border: none;
+    background-color: #e91e63;
+    color: white;
+    padding: 14px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="rose">🌹</div>
+<h1>First Valentine’s Day!</h1>
+
+<br><br>
+
+<button onclick="startLove()">Clicking in...</button>
+
+<audio id="bgm" loop>
+    <!-- Tamil love song (instrumental / soft) -->
+    <source src="amil-love.mp3" type="audio/mp3">
+>
+</audio>
+
+<script>
+function startLove() {
+    document.getElementById("bgm").play();
+    setTimeout(() => {
+        window.location.href = "love.html";
+    }, 1000);
+}
+</script>
+
+</body>
+</html>

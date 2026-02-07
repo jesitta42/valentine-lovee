@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>J & J Forever</title>
+
+<style>
+body {
+    background: radial-gradient(#fffb1bf5, #bf0e0e);
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+h1 {
+    color: #c62a1c;
+    margin-top: 25px;
+}
+
+/* Fade-in name */
+.name {
+    font-size: 28px;
+    color: #eae9e9;
+    opacity: 0;
+    animation: fadeIn 3s forwards;
+    animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* GIF */
+.gif img {
+    width: 280px;
+    margin: 25px 0;
+}
+
+.flowers {
+    font-size: 80px;
+}
+
+/* Pulsing Heart */
+.heart {
+    font-size: 100px;
+    margin-top: 15px;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Final line */
+.final-line {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #ffffff;
+    font-style: italic;
+}
+
+/* Falling hearts */
+.heart-fall {
+    position: fixed;
+    top: -10%;
+    font-size: 24px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(110vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎶 Soft Tamil Love BGM -->
+<audio autoplay loop>
+    <!-- Replace this with your uploaded Tamil instrumental MP3 -->
+    <source src="amil-love.mp3" type="audio/mp3">
+
+</audio>
+
+<h1>J and J 💛 meant forever!</h1>
+
+<div class="name">Jocy💛 </div>
+
+<div class="gif">
+    <img src="https://c.tenor.com/5-oeV-agn6sAAAAC/kawaii-loveyou.gif"
+         alt="Tortoise and Rabbit Love">
+</div>
+
+<div class="flowers">
+    🌹 + 🌻 = 💛💛
+</div>
+
+<div class="heart">
+    ❤️
+</div>
+
+<div class="final-line">
+    “From the slow and steady 🐢 to the fast and loving 🐇 — together forever.”
+</div>
+
+<!-- Falling Hearts Script -->
+<script>
+for (let i = 0; i < 50; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart-fall";
+    heart.innerHTML = "❤️ 🌻";
+    heart.style.left = Math.random() * 150 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+    heart.style.fontSize = (16 + Math.random() * 20) + "px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
